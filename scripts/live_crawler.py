@@ -13,6 +13,7 @@ import json
 import html as htmllib
 import urllib.request
 from datetime import datetime, timedelta, timezone
+from typing import Any, Optional
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -64,7 +65,7 @@ ACTUARY_ROLE_PATTERN = re.compile(
 )
 
 
-def is_canada_location(loc_str):
+def is_canada_location(loc_str: Optional[str]) -> bool:
     """위치 문자열이 캐나다 지역인지 정밀 판별합니다 ('on-site', 'Ontario, CA', 'Burlington, VT' 등 오탐 방지)."""
     s = (loc_str or "").strip()
     if not s:
@@ -78,7 +79,7 @@ def is_canada_location(loc_str):
     return False
 
 
-def clean_html_text(raw_html):
+def clean_html_text(raw_html: str) -> str:
     """HTML 태그 및 엔티티를 제거하고 깔끔한 단일 행 문자열로 변환합니다."""
     text = re.sub(r"<br\s*/?>", ", ", raw_html)
     text = re.sub(r"<summary>.*?</summary>", "", text, flags=re.DOTALL)
@@ -87,7 +88,7 @@ def clean_html_text(raw_html):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def parse_age_days(age_str):
+def parse_age_days(age_str: Optional[str]) -> int:
     """'0d', '3d', '1mo' 등의 문자열을 일(day) 단위 정수로 변환합니다."""
     s = (age_str or "").strip().lower()
     m_day = re.match(r"^(\d+)\s*d$", s)
@@ -102,7 +103,7 @@ def parse_age_days(age_str):
     return 999
 
 
-def extract_tags(role, track, company):
+def extract_tags(role: str, track: str, company: str) -> list[str]:
     """직무명과 트랙에 따라 핵심 기술/역량 태그를 생성합니다 (단어 경계 매칭으로 Grainger->AI 등 오탐 방지)."""
     tags = []
     text = f"{role} {company}"
@@ -140,7 +141,7 @@ def extract_tags(role, track, company):
     return tags[:4]
 
 
-def estimate_compensation(country, track, company, role):
+def estimate_compensation(country: str, track: str, company: Optional[str], role: str) -> str:
     """국가 및 직무 트랙 기준 학부 인턴십 시급/급여 가이드라인 표기"""
     comp_lower = (company or "").lower()
     if any(
@@ -212,14 +213,11 @@ def estimate_compensation(country, track, company, role):
         return "$40 ~ $60 / hr USD"
 
 
-def fetch_live_simplify_postings(base_date=None):
+def parse_simplify_readme(readme: str, base_date_str: str) -> list[dict[str, Any]]:
     """
-    SimplifyJobs GitHub 실시간 피드에서 북미(CA/US) 학부생 지원 가능 공고를 수집합니다.
+    SimplifyJobs README 원문(HTML 테이블 포함)을 파싱하여 북미(CA/US) 학부생 지원 가능 공고 리스트를 반환합니다.
     """
-    base_date = base_date or datetime.now(KST).date()
-    req = urllib.request.Request(SIMPLIFY_README_URL, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        readme = resp.read().decode("utf-8", errors="ignore")
+    base_date = datetime.strptime(base_date_str, "%Y-%m-%d").date()
 
     sections = [
         ("quant", "Quantitative Finance Internship Roles"),
@@ -332,6 +330,17 @@ def fetch_live_simplify_postings(base_date=None):
             })
 
     return collected
+
+
+def fetch_live_simplify_postings(base_date=None):
+    """
+    SimplifyJobs GitHub 실시간 피드에서 북미(CA/US) 학부생 지원 가능 공고를 수집합니다.
+    """
+    base_date = base_date or datetime.now(KST).date()
+    req = urllib.request.Request(SIMPLIFY_README_URL, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        readme = resp.read().decode("utf-8", errors="ignore")
+    return parse_simplify_readme(readme, base_date.isoformat())
 
 
 def build_curated_postings(all_live_postings):
@@ -639,5 +648,27 @@ def sync_all_data():
     }
 
 
+# >>> rust-anything: live-crawler-rs is on. `rust-anything disable ../rust/live-crawler-rs` removes this block.
+def _rust_anything_live_crawler_rs():
+    import importlib, os, sys
+    mode = os.environ.get("RUST_ANYTHING_MODE")
+    if mode == "old" or os.environ.get("RUST_ANYTHING_UNIT_LIVE_CRAWLER") == "original":
+        return
+    at = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../rust/live-crawler-rs/python"))
+    sys.path.insert(0, at)
+    try:
+        native = importlib.import_module("live_crawler_rs")
+    except ImportError:
+        if mode == "new":
+            raise
+        return
+    finally:
+        sys.path.remove(at)
+    globals().update({name: getattr(native, name) for name in ["is_canada_location", "clean_html_text", "parse_age_days", "extract_tags", "estimate_compensation", "parse_simplify_readme"]})
+
+
+_rust_anything_live_crawler_rs()
+del _rust_anything_live_crawler_rs
+# <<< rust-anything: live-crawler-rs
 if __name__ == "__main__":
     sync_all_data()

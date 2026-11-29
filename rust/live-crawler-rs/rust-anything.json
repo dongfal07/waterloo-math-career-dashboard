@@ -1,0 +1,296 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "D:\\04. Antigravity-projects\\19. North American university career information",
+  "unit": "scripts/",
+  "language": "python",
+  "kind": "pyo3",
+  "crate_name": "live-crawler-rs",
+  "exports": [
+    {
+      "name": "is_canada_location",
+      "file": "scripts/live_crawler.py",
+      "line": 68,
+      "params": [
+        {
+          "name": "loc_str",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "clean_html_text",
+      "file": "scripts/live_crawler.py",
+      "line": 82,
+      "params": [
+        {
+          "name": "raw_html",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parse_age_days",
+      "file": "scripts/live_crawler.py",
+      "line": 91,
+      "params": [
+        {
+          "name": "age_str",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "int",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "extract_tags",
+      "file": "scripts/live_crawler.py",
+      "line": 106,
+      "params": [
+        {
+          "name": "role",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "track",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "company",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "estimate_compensation",
+      "file": "scripts/live_crawler.py",
+      "line": 144,
+      "params": [
+        {
+          "name": "country",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "track",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "company",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "role",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parse_simplify_readme",
+      "file": "scripts/live_crawler.py",
+      "line": 216,
+      "params": [
+        {
+          "name": "readme",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "base_date_str",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, unknown>[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [
+    {
+      "name": "notify_scheduler_started",
+      "file": "scripts/auto_scheduler.py",
+      "line": 27,
+      "reason": "Telegram HTTP I/O and clock"
+    },
+    {
+      "name": "run_scheduler",
+      "file": "scripts/auto_scheduler.py",
+      "line": 43,
+      "reason": "infinite sleep loop daemon"
+    },
+    {
+      "name": "run_git_push",
+      "file": "scripts/github_push.py",
+      "line": 21,
+      "reason": "interactive subprocess git push and browser launch"
+    },
+    {
+      "name": "fetch_live_simplify_postings",
+      "file": "scripts/live_crawler.py",
+      "line": 335,
+      "reason": "thin HTTP urllib wrapper calling parse_simplify_readme"
+    },
+    {
+      "name": "build_curated_postings",
+      "file": "scripts/live_crawler.py",
+      "line": 346,
+      "reason": "non-bottleneck (0.23 ms) curation step"
+    },
+    {
+      "name": "get_official_waterloo_coop_schedule",
+      "file": "scripts/live_crawler.py",
+      "line": 398,
+      "reason": "static schedule metadata"
+    },
+    {
+      "name": "verify_uw_dates_page",
+      "file": "scripts/live_crawler.py",
+      "line": 527,
+      "reason": "HTTP urllib network check"
+    },
+    {
+      "name": "filter_expired_existing_postings",
+      "file": "scripts/live_crawler.py",
+      "line": 538,
+      "reason": "local JSON file I/O"
+    },
+    {
+      "name": "sync_all_data",
+      "file": "scripts/live_crawler.py",
+      "line": 561,
+      "reason": "orchestrator performing HTTP and file I/O"
+    },
+    {
+      "name": "get_local_ip",
+      "file": "scripts/run_server.py",
+      "line": 33,
+      "reason": "UDP socket I/O"
+    },
+    {
+      "name": "open_browser_delayed",
+      "file": "scripts/run_server.py",
+      "line": 192,
+      "reason": "sleep and webbrowser launcher"
+    },
+    {
+      "name": "find_available_server",
+      "file": "scripts/run_server.py",
+      "line": 200,
+      "reason": "TCP server bind loop"
+    },
+    {
+      "name": "run_server",
+      "file": "scripts/run_server.py",
+      "line": 211,
+      "reason": "HTTP server main loop"
+    },
+    {
+      "name": "DashboardRequestHandler",
+      "file": "scripts/run_server.py",
+      "line": 45,
+      "reason": "class: Python HTTP server handler class"
+    },
+    {
+      "name": "load_json",
+      "file": "scripts/telegram_notifier.py",
+      "line": 38,
+      "reason": "local JSON file I/O"
+    },
+    {
+      "name": "send_telegram_message",
+      "file": "scripts/telegram_notifier.py",
+      "line": 45,
+      "reason": "Telegram Bot API HTTP I/O"
+    },
+    {
+      "name": "today_kst",
+      "file": "scripts/telegram_notifier.py",
+      "line": 108,
+      "reason": "system clock helper"
+    },
+    {
+      "name": "compute_d_day",
+      "file": "scripts/telegram_notifier.py",
+      "line": 112,
+      "reason": "non-bottleneck small date helper"
+    },
+    {
+      "name": "ensure_live_sync",
+      "file": "scripts/telegram_notifier.py",
+      "line": 126,
+      "reason": "orchestrator wrapper"
+    },
+    {
+      "name": "notify_d_day_alerts",
+      "file": "scripts/telegram_notifier.py",
+      "line": 135,
+      "reason": "file I/O and Telegram HTTP I/O"
+    },
+    {
+      "name": "notify_job_postings",
+      "file": "scripts/telegram_notifier.py",
+      "line": 195,
+      "reason": "file I/O and Telegram HTTP I/O"
+    },
+    {
+      "name": "notify_dashboard_link",
+      "file": "scripts/telegram_notifier.py",
+      "line": 265,
+      "reason": "Telegram HTTP I/O"
+    },
+    {
+      "name": "notify_test_ping",
+      "file": "scripts/telegram_notifier.py",
+      "line": 282,
+      "reason": "Telegram HTTP I/O"
+    }
+  ],
+  "end_state": "bindings"
+}
