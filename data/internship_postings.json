@@ -1,5 +1,101 @@
 [
   {
+    "company": "FanDuel",
+    "title": "Research & Insights Co-op",
+    "location": "Toronto, ON, Canada",
+    "country": "CA",
+    "track": "data_ai",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$27 ~ $38 / hr CAD (Co-op)",
+    "visa_sponsorship": "Co-op Work Permit 지원 가능",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://boards.greenhouse.io/embed/job_app?token=8496320",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
+    "tags": [
+      "Waterloo Co-op",
+      "Python",
+      "SQL",
+      "Machine Learning"
+    ],
+    "summary": "[실시간 수집 · 0d 전 등록] FanDuel의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
+    "id": "live-01"
+  },
+  {
+    "company": "Synopsys",
+    "title": "AI Engineering Intern",
+    "location": "Mississauga, ON, Canada",
+    "country": "CA",
+    "track": "software",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$28 ~ $42 / hr CAD (Co-op)",
+    "visa_sponsorship": "Co-op Work Permit 지원 가능",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://synopsys.avature.net/careers/JobDetail/20043",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
+    "tags": [
+      "AI / LLM",
+      "Algorithms",
+      "Python / C++",
+      "Distributed Systems"
+    ],
+    "summary": "[실시간 수집 · 0d 전 등록] Synopsys의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Mississauga, ON, Canada).",
+    "id": "live-02"
+  },
+  {
+    "company": "Royal Bank of Canada",
+    "title": "Summer Markets Data Analyst Intern",
+    "location": "Toronto, ON, Canada",
+    "country": "CA",
+    "track": "quant",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$30 ~ $45 / hr CAD (Co-op)",
+    "visa_sponsorship": "Co-op Work Permit 지원 가능",
+    "source": "SimplifyJobs Live (1d ago)",
+    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
+    "posted_date": "2026-12-16",
+    "age_days": 1,
+    "age_label": "1d",
+    "deadline": "2027-01-20",
+    "tags": [
+      "Data Science",
+      "Python",
+      "Probability & Stats",
+      "Stochastic Modeling"
+    ],
+    "summary": "[실시간 수집 · 1d 전 등록] Royal Bank of Canada의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
+    "id": "live-03"
+  },
+  {
+    "company": "Mackenzie Investments",
+    "title": "AI Program Intern",
+    "location": "Ontario, Canada",
+    "country": "CA",
+    "track": "data_ai",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$27 ~ $38 / hr CAD (Co-op)",
+    "visa_sponsorship": "Co-op Work Permit 지원 가능",
+    "source": "SimplifyJobs Live (1d ago)",
+    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false",
+    "posted_date": "2026-12-16",
+    "age_days": 1,
+    "age_label": "1d",
+    "deadline": "2027-01-20",
+    "tags": [
+      "AI / LLM",
+      "Python",
+      "SQL",
+      "Machine Learning"
+    ],
+    "summary": "[실시간 수집 · 1d 전 등록] Mackenzie Investments의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Ontario, Canada).",
+    "id": "live-04"
+  },
+  {
     "company": "Scotiabank",
     "title": "GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern",
     "location": "Toronto, ON, Canada",
@@ -8,11 +104,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$28 ~ $42 / hr CAD (Co-op)",
     "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (0d ago)",
+    "source": "SimplifyJobs Live (1d ago)",
     "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
     "posted_date": "2026-12-16",
-    "age_days": 0,
-    "age_label": "0d",
+    "age_days": 1,
+    "age_label": "1d",
     "deadline": "2027-01-20",
     "tags": [
       "Full-Stack",
@@ -20,8 +116,8 @@
       "Algorithms",
       "Python / C++"
     ],
-    "summary": "[실시간 수집 · 0d 전 등록] Scotiabank의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
-    "id": "live-01"
+    "summary": "[실시간 수집 · 1d 전 등록] Scotiabank의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
+    "id": "live-05"
   },
   {
     "company": "Celestica",
@@ -32,11 +128,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$27 ~ $38 / hr CAD (Co-op)",
     "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (1d ago)",
+    "source": "SimplifyJobs Live (2d ago)",
     "url": "https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-Data-Analytics-ON/1460684533/?ats=successfactors",
     "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
+    "age_days": 2,
+    "age_label": "2d",
     "deadline": "2027-01-19",
     "tags": [
       "Data Science",
@@ -44,32 +140,8 @@
       "Python",
       "SQL"
     ],
-    "summary": "[실시간 수집 · 1d 전 등록] Celestica의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
-    "id": "live-02"
-  },
-  {
-    "company": "Royal Bank of Canada",
-    "title": "Procurement Analyst Intern",
-    "location": "Toronto, ON, Canada",
-    "country": "CA",
-    "track": "data_ai",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$27 ~ $38 / hr CAD (Co-op)",
-    "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (1d ago)",
-    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer_R-0000194533-1",
-    "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
-    "deadline": "2027-01-19",
-    "tags": [
-      "Python",
-      "SQL",
-      "Machine Learning",
-      "Statistics"
-    ],
-    "summary": "[실시간 수집 · 1d 전 등록] Royal Bank of Canada의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
-    "id": "live-03"
+    "summary": "[실시간 수집 · 2d 전 등록] Celestica의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
+    "id": "live-06"
   },
   {
     "company": "City of Woodstock",
@@ -80,11 +152,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$27 ~ $38 / hr CAD (Co-op)",
     "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (1d ago)",
+    "source": "SimplifyJobs Live (2d ago)",
     "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
     "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
+    "age_days": 2,
+    "age_label": "2d",
     "deadline": "2027-01-19",
     "tags": [
       "Waterloo Co-op",
@@ -92,8 +164,8 @@
       "SQL",
       "Machine Learning"
     ],
-    "summary": "[실시간 수집 · 1d 전 등록] City of Woodstock의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Woodstock, ON, Canada).",
-    "id": "live-04"
+    "summary": "[실시간 수집 · 2d 전 등록] City of Woodstock의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Woodstock, ON, Canada).",
+    "id": "live-07"
   },
   {
     "company": "PricewaterhouseCoopers (PwC)",
@@ -104,11 +176,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$28 ~ $42 / hr CAD (Co-op)",
     "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (1d ago)",
+    "source": "SimplifyJobs Live (2d ago)",
     "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
     "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
+    "age_days": 2,
+    "age_label": "2d",
     "deadline": "2027-01-19",
     "tags": [
       "Waterloo Co-op",
@@ -116,32 +188,8 @@
       "Python / C++",
       "Distributed Systems"
     ],
-    "summary": "[실시간 수집 · 1d 전 등록] PricewaterhouseCoopers (PwC)의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
-    "id": "live-05"
-  },
-  {
-    "company": "Mackenzie Investments",
-    "title": "Investment Management Intern - AI Fixed Income",
-    "location": "Montreal, QC, Canada",
-    "country": "CA",
-    "track": "software",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$28 ~ $42 / hr CAD (Co-op)",
-    "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (1d ago)",
-    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?mobile=true&needsRedirect=false",
-    "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
-    "deadline": "2027-01-19",
-    "tags": [
-      "AI / LLM",
-      "Algorithms",
-      "Python / C++",
-      "Distributed Systems"
-    ],
-    "summary": "[실시간 수집 · 1d 전 등록] Mackenzie Investments의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Montreal, QC, Canada).",
-    "id": "live-06"
+    "summary": "[실시간 수집 · 2d 전 등록] PricewaterhouseCoopers (PwC)의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
+    "id": "live-08"
   },
   {
     "company": "Rockwell Automation",
@@ -152,11 +200,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$27 ~ $38 / hr CAD (Co-op)",
     "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (2d ago)",
+    "source": "SimplifyJobs Live (3d ago)",
     "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
     "posted_date": "2026-12-14",
-    "age_days": 2,
-    "age_label": "2d",
+    "age_days": 3,
+    "age_label": "3d",
     "deadline": "2027-01-18",
     "tags": [
       "AI / LLM",
@@ -164,8 +212,8 @@
       "Python",
       "SQL"
     ],
-    "summary": "[실시간 수집 · 2d 전 등록] Rockwell Automation의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Waterloo, ON, Canada).",
-    "id": "live-07"
+    "summary": "[실시간 수집 · 3d 전 등록] Rockwell Automation의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Waterloo, ON, Canada).",
+    "id": "live-09"
   },
   {
     "company": "Mastercard",
@@ -176,11 +224,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$28 ~ $42 / hr CAD (Co-op)",
     "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (2d ago)",
+    "source": "SimplifyJobs Live (3d ago)",
     "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Vancouver-Canada/Software-Engineer-Intern--Summer-2027---Vancouver--Canada_R-287620",
     "posted_date": "2026-12-14",
-    "age_days": 2,
-    "age_label": "2d",
+    "age_days": 3,
+    "age_label": "3d",
     "deadline": "2027-01-18",
     "tags": [
       "Algorithms",
@@ -188,55 +236,7 @@
       "Distributed Systems",
       "Git"
     ],
-    "summary": "[실시간 수집 · 2d 전 등록] Mastercard의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Vancouver, BC, Canada).",
-    "id": "live-08"
-  },
-  {
-    "company": "Capital One",
-    "title": "Backend Software Engineer Intern - Team BackToTheCRedit",
-    "location": "Toronto, ON, Canada",
-    "country": "CA",
-    "track": "software",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$28 ~ $42 / hr CAD (Co-op)",
-    "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (2d ago)",
-    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-BackToTheCRedit---Summer-2027_R1007271",
-    "posted_date": "2026-12-14",
-    "age_days": 2,
-    "age_label": "2d",
-    "deadline": "2027-01-18",
-    "tags": [
-      "Backend Systems",
-      "Algorithms",
-      "Python / C++",
-      "Distributed Systems"
-    ],
-    "summary": "[실시간 수집 · 2d 전 등록] Capital One의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Toronto, ON, Canada).",
-    "id": "live-09"
-  },
-  {
-    "company": "Alayacare",
-    "title": "Fullstack Developer Intern",
-    "location": "Montreal, QC, Canada",
-    "country": "CA",
-    "track": "software",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$28 ~ $42 / hr CAD (Co-op)",
-    "visa_sponsorship": "Co-op Work Permit 지원 가능",
-    "source": "SimplifyJobs Live (4d ago)",
-    "url": "https://alayacare.com/open-positions?gh_jid=8982651002",
-    "posted_date": "2026-12-12",
-    "age_days": 4,
-    "age_label": "4d",
-    "deadline": "2027-01-16",
-    "tags": [
-      "Full-Stack",
-      "Algorithms",
-      "Python / C++",
-      "Distributed Systems"
-    ],
-    "summary": "[실시간 수집 · 4d 전 등록] Alayacare의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Montreal, QC, Canada).",
+    "summary": "[실시간 수집 · 3d 전 등록] Mastercard의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Vancouver, BC, Canada).",
     "id": "live-10"
   },
   {
@@ -248,11 +248,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$55 ~ $85 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (1d ago)",
+    "source": "SimplifyJobs Live (2d ago)",
     "url": "https://workforcenow.adp.com/job?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314858975_6",
     "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
+    "age_days": 2,
+    "age_label": "2d",
     "deadline": "2027-01-19",
     "tags": [
       "Python",
@@ -260,7 +260,7 @@
       "Stochastic Modeling",
       "C++"
     ],
-    "summary": "[실시간 수집 · 1d 전 등록] Investment Company Institute의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Washington, DC).",
+    "summary": "[실시간 수집 · 2d 전 등록] Investment Company Institute의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Washington, DC).",
     "id": "live-11"
   },
   {
@@ -272,11 +272,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$55 ~ $85 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (4d ago)",
+    "source": "SimplifyJobs Live (5d ago)",
     "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Hedging-Analyst-Internship-Fully-Onsite-MN-55416/1430591933/?ats=successfactors",
     "posted_date": "2026-12-12",
-    "age_days": 4,
-    "age_label": "4d",
+    "age_days": 5,
+    "age_label": "5d",
     "deadline": "2027-01-16",
     "tags": [
       "Python",
@@ -284,7 +284,7 @@
       "Stochastic Modeling",
       "C++"
     ],
-    "summary": "[실시간 수집 · 4d 전 등록] Allianz의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Minneapolis, MN).",
+    "summary": "[실시간 수집 · 5d 전 등록] Allianz의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Minneapolis, MN).",
     "id": "live-12"
   },
   {
@@ -296,11 +296,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$55 ~ $85 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (5d ago)",
+    "source": "SimplifyJobs Live (6d ago)",
     "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250062004",
     "posted_date": "2026-12-11",
-    "age_days": 5,
-    "age_label": "5d",
+    "age_days": 6,
+    "age_label": "6d",
     "deadline": "2027-01-15",
     "tags": [
       "Risk Analytics",
@@ -308,7 +308,7 @@
       "Probability & Stats",
       "Stochastic Modeling"
     ],
-    "summary": "[실시간 수집 · 5d 전 등록] Galaxy의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (NYC).",
+    "summary": "[실시간 수집 · 6d 전 등록] Galaxy의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (NYC).",
     "id": "live-13"
   },
   {
@@ -320,11 +320,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$55 ~ $85 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (8d ago)",
+    "source": "SimplifyJobs Live (9d ago)",
     "url": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
     "posted_date": "2026-12-08",
-    "age_days": 8,
-    "age_label": "8d",
+    "age_days": 9,
+    "age_label": "9d",
     "deadline": "2027-01-12",
     "tags": [
       "Python",
@@ -332,7 +332,7 @@
       "Stochastic Modeling",
       "C++"
     ],
-    "summary": "[실시간 수집 · 8d 전 등록] MerQube의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (NYC).",
+    "summary": "[실시간 수집 · 9d 전 등록] MerQube의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (NYC).",
     "id": "live-14"
   },
   {
@@ -344,11 +344,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$55 ~ $85 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (12d ago)",
+    "source": "SimplifyJobs Live (13d ago)",
     "url": "https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us",
     "posted_date": "2026-12-04",
-    "age_days": 12,
-    "age_label": "12d",
+    "age_days": 13,
+    "age_label": "13d",
     "deadline": "2027-01-08",
     "tags": [
       "Risk Analytics",
@@ -356,7 +356,7 @@
       "Probability & Stats",
       "Stochastic Modeling"
     ],
-    "summary": "[실시간 수집 · 12d 전 등록] First Citizens BancShares의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Raleigh, NC).",
+    "summary": "[실시간 수집 · 13d 전 등록] First Citizens BancShares의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Raleigh, NC).",
     "id": "live-15"
   },
   {
@@ -368,11 +368,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$55 ~ $85 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (15d ago)",
+    "source": "SimplifyJobs Live (16d ago)",
     "url": "https://washnats.rec.pro.ukg.net/MON1001WNBC/JobBoard/769be41b-7ab1-40e5-b837-33d7c87b5787/OpportunityDetail?opportunityId=7ef65162-594b-488a-8eca-aae656e84b72",
     "posted_date": "2026-12-01",
-    "age_days": 15,
-    "age_label": "15d",
+    "age_days": 16,
+    "age_label": "16d",
     "deadline": "2027-01-05",
     "tags": [
       "Python",
@@ -380,7 +380,7 @@
       "Stochastic Modeling",
       "C++"
     ],
-    "summary": "[실시간 수집 · 15d 전 등록] Washington Nationals의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Washington, DC).",
+    "summary": "[실시간 수집 · 16d 전 등록] Washington Nationals의 퀀트 금융·트레이딩·리스크 학부 인턴십/코옵 포지션 (Washington, DC).",
     "id": "live-16"
   },
   {
@@ -392,11 +392,11 @@
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$30 ~ $45 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (15d ago)",
+    "source": "SimplifyJobs Live (16d ago)",
     "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735",
     "posted_date": "2026-12-01",
-    "age_days": 15,
-    "age_label": "15d",
+    "age_days": 16,
+    "age_label": "16d",
     "deadline": "2027-01-05",
     "tags": [
       "Risk Analytics",
@@ -404,7 +404,7 @@
       "SOA Exam P/FM",
       "Risk Modeling"
     ],
-    "summary": "[실시간 수집 · 15d 전 등록] State Street의 보험계리·리스크 모델링 학부 인턴십/코옵 포지션 (Boston, MA).",
+    "summary": "[실시간 수집 · 16d 전 등록] State Street의 보험계리·리스크 모델링 학부 인턴십/코옵 포지션 (Boston, MA).",
     "id": "live-17"
   },
   {
@@ -418,10 +418,10 @@
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
     "source": "SimplifyJobs Live (1mo ago)",
     "url": "https://revantage.wd1.myworkdayjobs.com/Revantage/job/Chicago-IL/Insurance-Technology---AI-Analytics-Intern--Summer-2027_JR104539",
-    "posted_date": "2026-11-16",
+    "posted_date": "2026-11-17",
     "age_days": 30,
     "age_label": "1mo",
-    "deadline": "2026-12-23",
+    "deadline": "2026-12-24",
     "tags": [
       "AI / LLM",
       "Statistical Analysis",
@@ -432,8 +432,80 @@
     "id": "live-18"
   },
   {
+    "company": "↳",
+    "title": "AI/ML Resident - Human Centered Machine Learning",
+    "location": "Pittsburgh, PA",
+    "country": "US",
+    "track": "data_ai",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$38 ~ $55 / hr USD",
+    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://jobs.apple.com/en-us/details/200700397",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
+    "tags": [
+      "Machine Learning",
+      "AI / LLM",
+      "Python",
+      "SQL"
+    ],
+    "summary": "[실시간 수집 · 0d 전 등록] ↳의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Pittsburgh, PA).",
+    "id": "live-19"
+  },
+  {
+    "company": "Tesla",
+    "title": "Machine Learning Software Engineer Intern - Information Security",
+    "location": "Bellevue, WA",
+    "country": "US",
+    "track": "data_ai",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$38 ~ $55 / hr USD",
+    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://www.tesla.com/careers/search/job/293242",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
+    "tags": [
+      "Machine Learning",
+      "Python",
+      "SQL",
+      "Statistics"
+    ],
+    "summary": "[실시간 수집 · 0d 전 등록] Tesla의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Bellevue, WA).",
+    "id": "live-20"
+  },
+  {
+    "company": "University of Phoenix",
+    "title": "Data Engineer Intern",
+    "location": "Remote in USA",
+    "country": "US",
+    "track": "data_ai",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$38 ~ $55 / hr USD",
+    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://uop.avature.net/careers/JobDetail/26122",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
+    "tags": [
+      "Data Science",
+      "Python",
+      "SQL",
+      "Machine Learning"
+    ],
+    "summary": "[실시간 수집 · 0d 전 등록] University of Phoenix의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Remote in USA).",
+    "id": "live-21"
+  },
+  {
     "company": "WPS Health Solutions",
-    "title": "Data Analyst Intern",
+    "title": "Data & AI Governance Analyst Intern",
     "location": "Madison, WI",
     "country": "US",
     "track": "data_ai",
@@ -441,234 +513,162 @@
     "hourly_rate": "$38 ~ $55 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
     "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-    "posted_date": "2026-12-16",
+    "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
+    "posted_date": "2026-12-17",
     "age_days": 0,
     "age_label": "0d",
-    "deadline": "2027-01-20",
-    "tags": [
-      "Data Science",
-      "Python",
-      "SQL",
-      "Machine Learning"
-    ],
-    "summary": "[실시간 수집 · 0d 전 등록] WPS Health Solutions의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Madison, WI).",
-    "id": "live-19"
-  },
-  {
-    "company": "Collaborative Robotics",
-    "title": "AI Research Engineer Intern",
-    "location": "Seattle, WA",
-    "country": "US",
-    "track": "data_ai",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$38 ~ $55 / hr USD",
-    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
-    "posted_date": "2026-12-16",
-    "age_days": 0,
-    "age_label": "0d",
-    "deadline": "2027-01-20",
+    "deadline": "2027-01-21",
     "tags": [
       "AI / LLM",
+      "Data Science",
       "Python",
-      "SQL",
-      "Machine Learning"
+      "SQL"
     ],
-    "summary": "[실시간 수집 · 0d 전 등록] Collaborative Robotics의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Seattle, WA).",
-    "id": "live-20"
+    "summary": "[실시간 수집 · 0d 전 등록] WPS Health Solutions의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Madison, WI).",
+    "id": "live-22"
   },
   {
-    "company": "Tesla",
-    "title": "Software Engineer Intern - SI Infrastructure",
-    "location": "Palo Alto, CA",
+    "company": "Port Authority NY NJ",
+    "title": "Summer Intern - Strategic Analysis & Forecasting",
+    "location": "NYC",
     "country": "US",
     "track": "data_ai",
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$38 ~ $55 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
     "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://www.tesla.com/careers/search/job/293013",
-    "posted_date": "2026-12-16",
+    "url": "https://jobs.jobvite.com/panynj/job/o5gdBfwT?nl=1&nl=1&fr=false",
+    "posted_date": "2026-12-17",
     "age_days": 0,
     "age_label": "0d",
-    "deadline": "2027-01-20",
+    "deadline": "2027-01-21",
     "tags": [
       "Python",
       "SQL",
       "Machine Learning",
       "Statistics"
     ],
-    "summary": "[실시간 수집 · 0d 전 등록] Tesla의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (Palo Alto, CA).",
-    "id": "live-21"
-  },
-  {
-    "company": "Metropolitan Transportation Authority",
-    "title": "Open Data Engineer Intern",
-    "location": "NYC",
-    "country": "US",
-    "track": "data_ai",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$38 ~ $55 / hr USD",
-    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false",
-    "posted_date": "2026-12-16",
-    "age_days": 0,
-    "age_label": "0d",
-    "deadline": "2027-01-20",
-    "tags": [
-      "Data Science",
-      "Python",
-      "SQL",
-      "Machine Learning"
-    ],
-    "summary": "[실시간 수집 · 0d 전 등록] Metropolitan Transportation Authority의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (NYC).",
-    "id": "live-22"
-  },
-  {
-    "company": "AbbVie",
-    "title": "Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
-    "location": "North Chicago, IL",
-    "country": "US",
-    "track": "data_ai",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$38 ~ $55 / hr USD",
-    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017463056",
-    "posted_date": "2026-12-16",
-    "age_days": 0,
-    "age_label": "0d",
-    "deadline": "2027-01-20",
-    "tags": [
-      "AI / LLM",
-      "Python",
-      "SQL",
-      "Machine Learning"
-    ],
-    "summary": "[실시간 수집 · 0d 전 등록] AbbVie의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (North Chicago, IL).",
+    "summary": "[실시간 수집 · 0d 전 등록] Port Authority NY NJ의 데이터 사이언스·AI·머신러닝 학부 인턴십/코옵 포지션 (NYC).",
     "id": "live-23"
   },
   {
-    "company": "Intuitive Surgical",
-    "title": "Manufacturing Software Engineer Intern",
-    "location": "Sunnyvale, CA",
+    "company": "Handshake",
+    "title": "Software Engineer Intern",
+    "location": "SF",
     "country": "US",
     "track": "software",
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$40 ~ $60 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
     "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://jobs.smartrecruiters.com/Intuitive/744000167342199",
-    "posted_date": "2026-12-16",
+    "url": "https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774/application?embed=true",
+    "posted_date": "2026-12-17",
     "age_days": 0,
     "age_label": "0d",
-    "deadline": "2027-01-20",
+    "deadline": "2027-01-21",
     "tags": [
       "Algorithms",
       "Python / C++",
       "Distributed Systems",
       "Git"
     ],
-    "summary": "[실시간 수집 · 0d 전 등록] Intuitive Surgical의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Sunnyvale, CA).",
+    "summary": "[실시간 수집 · 0d 전 등록] Handshake의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (SF).",
     "id": "live-24"
   },
   {
-    "company": "Empire State Realty Trust",
-    "title": "AI Intern",
-    "location": "NYC",
+    "company": "Figure",
+    "title": "Middleware Intern",
+    "location": "San Jose, CA",
     "country": "US",
     "track": "software",
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$40 ~ $60 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
     "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply",
-    "posted_date": "2026-12-16",
+    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736967006",
+    "posted_date": "2026-12-17",
     "age_days": 0,
     "age_label": "0d",
-    "deadline": "2027-01-20",
-    "tags": [
-      "AI / LLM",
-      "Algorithms",
-      "Python / C++",
-      "Distributed Systems"
-    ],
-    "summary": "[실시간 수집 · 0d 전 등록] Empire State Realty Trust의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (NYC).",
-    "id": "live-25"
-  },
-  {
-    "company": "Ralliant",
-    "title": "AI Product Quality & Innovation Intern",
-    "location": "Beaverton, OR",
-    "country": "US",
-    "track": "software",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$40 ~ $60 / hr USD",
-    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (0d ago)",
-    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333",
-    "posted_date": "2026-12-16",
-    "age_days": 0,
-    "age_label": "0d",
-    "deadline": "2027-01-20",
-    "tags": [
-      "AI / LLM",
-      "Algorithms",
-      "Python / C++",
-      "Distributed Systems"
-    ],
-    "summary": "[실시간 수집 · 0d 전 등록] Ralliant의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Beaverton, OR).",
-    "id": "live-26"
-  },
-  {
-    "company": "Infleqtion",
-    "title": "Software Engineer Intern",
-    "location": "Madison, WI",
-    "country": "US",
-    "track": "software",
-    "target_level": "Undergrad (Co-op / Summer Intern)",
-    "hourly_rate": "$40 ~ $60 / hr USD",
-    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (1d ago)",
-    "url": "https://apply.workable.com/coldquanta/j/762CA7A812/apply",
-    "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
-    "deadline": "2027-01-19",
+    "deadline": "2027-01-21",
     "tags": [
       "Algorithms",
       "Python / C++",
       "Distributed Systems",
       "Git"
     ],
-    "summary": "[실시간 수집 · 1d 전 등록] Infleqtion의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Madison, WI).",
-    "id": "live-27"
+    "summary": "[실시간 수집 · 0d 전 등록] Figure의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (San Jose, CA).",
+    "id": "live-25"
   },
   {
-    "company": "AMETEK",
-    "title": "Engineering Automation and AI Intern",
-    "location": "San Diego, CA",
+    "company": "Smartsheet",
+    "title": "Software Engineer Intern - Create, Onboarding & Learning Team",
+    "location": "Bellevue, WA",
     "country": "US",
     "track": "software",
     "target_level": "Undergrad (Co-op / Summer Intern)",
     "hourly_rate": "$40 ~ $60 / hr USD",
     "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
-    "source": "SimplifyJobs Live (1d ago)",
-    "url": "https://jobs.ametek.com/job/San-Diego-Engineering-Automation-and-AI-Intern-CA-92121/1457438800/?ats=successfactors",
-    "posted_date": "2026-12-15",
-    "age_days": 1,
-    "age_label": "1d",
-    "deadline": "2027-01-19",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
     "tags": [
-      "AI / LLM",
       "Algorithms",
       "Python / C++",
-      "Distributed Systems"
+      "Distributed Systems",
+      "Git"
     ],
-    "summary": "[실시간 수집 · 1d 전 등록] AMETEK의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (San Diego, CA).",
+    "summary": "[실시간 수집 · 0d 전 등록] Smartsheet의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Bellevue, WA).",
+    "id": "live-26"
+  },
+  {
+    "company": "Schneider Electric",
+    "title": "Software Engineer Intern",
+    "location": "Irvine, CA",
+    "country": "US",
+    "track": "software",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$40 ~ $60 / hr USD",
+    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://se.jibeapply.com/jobs/149665?icims=1&lang=en-us",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
+    "tags": [
+      "Algorithms",
+      "Python / C++",
+      "Distributed Systems",
+      "Git"
+    ],
+    "summary": "[실시간 수집 · 0d 전 등록] Schneider Electric의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Irvine, CA).",
+    "id": "live-27"
+  },
+  {
+    "company": "Anduril",
+    "title": "Software Engineer Intern - Connected Warfare",
+    "location": "Washington, DC",
+    "country": "US",
+    "track": "software",
+    "target_level": "Undergrad (Co-op / Summer Intern)",
+    "hourly_rate": "$40 ~ $60 / hr USD",
+    "visa_sponsorship": "J-1 / F-1 비자 스폰서십 가능",
+    "source": "SimplifyJobs Live (0d ago)",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007",
+    "posted_date": "2026-12-17",
+    "age_days": 0,
+    "age_label": "0d",
+    "deadline": "2027-01-21",
+    "tags": [
+      "Algorithms",
+      "Python / C++",
+      "Distributed Systems",
+      "Git"
+    ],
+    "summary": "[실시간 수집 · 0d 전 등록] Anduril의 소프트웨어 엔지니어링 학부 인턴십/코옵 포지션 (Washington, DC).",
     "id": "live-28"
   }
 ]
