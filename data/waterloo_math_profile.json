@@ -401,16 +401,16 @@
     }
   },
   "live_sync_metadata": {
-    "last_synced_kst": "2026-12-25 12:20:45 KST",
+    "last_synced_kst": "2026-12-26 12:19:31 KST",
     "uw_official_dates_url": "https://uwaterloo.ca/co-operative-education/important-dates",
     "uw_official_page_verified": true,
     "live_jobs_source_url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md",
     "live_jobs_stats": {
-      "total_open_na_roles": 798,
-      "canada_open_roles": 116,
-      "quant_open_roles": 19,
-      "data_ai_open_roles": 420,
-      "software_open_roles": 357,
+      "total_open_na_roles": 868,
+      "canada_open_roles": 136,
+      "quant_open_roles": 22,
+      "data_ai_open_roles": 450,
+      "software_open_roles": 394,
       "actuary_open_roles": 2
     }
   }
